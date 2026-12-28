@@ -1,0 +1,4 @@
+/rex-calendar
+/dist/
+*.db*
+.DS_Store
