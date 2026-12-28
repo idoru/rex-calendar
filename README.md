@@ -2,6 +2,19 @@
 
 A read-only day, week and month calendar for terminal panes. Agents publish through a JSON CLI. Multiple processes on one host can use the same calendar without a daemon. Rex is optional. The calendar does not run scheduled jobs or publish to social networks.
 
+![Week view with a noon cross-post selected and a reminder to finish the TikTok draft](docs/media/week.png)
+
+[Day view](docs/media/day.png) · [Month view](docs/media/month.png) · [Download the demo (MP4, 19s)](https://raw.githubusercontent.com/idoru/rex-calendar/main/docs/media/demo.mp4)
+
+<details>
+<summary>Watch the calendar update as a post goes live</summary>
+
+The noon post is already live on X and Instagram. Open the event to see the step left on TikTok. When another process marks that destination posted, the calendar refreshes automatically.
+
+![Terminal demo switching from week to day, opening the draft instructions, then showing the updated status in month and week views](docs/media/demo.gif)
+
+</details>
+
 ## Install
 
 Download the macOS or Linux archive for your architecture from [Releases](https://github.com/idoru/rex-calendar/releases). Verify it as described below, extract it and put `rex-calendar` on your `PATH`. Or use Go 1.27.5 or later.
